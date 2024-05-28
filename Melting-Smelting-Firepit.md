@@ -1,1 +1,0 @@
-Craft the furnace, and place resin in soldering flux slot!
